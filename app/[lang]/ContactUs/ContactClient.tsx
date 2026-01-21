@@ -16,7 +16,7 @@ export default function ContactClient({ lang }: { lang: string }) {
       ),
       title: t.emailTitle,
       subtitle: t.emailSubtitle,
-      contact: "gaber.said.surveyor@gmail.com",
+      contact: "sgaber5000@gmail.com",
       link: "mailto:gaber.said.surveyor@gmail.com",
       color: "from-red-500 to-red-600"
     },

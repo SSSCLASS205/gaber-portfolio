@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  trailingSlash: true, // مهم جداً لـ S3
+  trailingSlash: true, 
   images: {
-    unoptimized: true, // S3 لا يدعم معالجة الصور تلقائياً
+    unoptimized: true, // S3 لا  معالجة الصور تلقائياً
   },
 };
 
