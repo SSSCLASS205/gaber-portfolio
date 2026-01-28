@@ -17,8 +17,8 @@ export default function HomeClient({ lang }: { lang: string }) {
             "@type": "Person",
             "name": isArabic ? "جابر سعيد" : "Gaber Said",
             "jobTitle": isArabic ? "خبير مساحة هندسية" : "Senior Land Surveyor",
-            "url": "https://your-domain.com", // استبدله برابط موقعك الحقيقي لاحقاً
-            "image": "https://your-domain.com/image.jpeg",
+            "url": "https://gaber-civil.vercel.app/", // استبدله برابط موقعك الحقيقي لاحقاً
+            "image": "https://gaber-civil.vercel.app/image.jpeg",
             "address": {
               "@type": "PostalAddress",
               "addressCountry": isArabic ? "مصر" : "Egypt"

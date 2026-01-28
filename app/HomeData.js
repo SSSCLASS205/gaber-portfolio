@@ -26,7 +26,7 @@ const content = {
     experience: {
       title: "المسيرة المهنية",
       company: "AAW للاستشارات الهندسية",
-      position: "كبير مساحين (1997 – 2023)",
+      position: "كبير مساحين (2004 – 2023)",
       projects: [
         { title: "أبتاون القاهرة (إعمار) - مصر", desc: "تأسيس نقاط التحكم الأرضي والرفع الطبوغرافي الشامل." },
         { title: "مشروع إمداد مياه عمان - سلطنة عمان", desc: "مسح مسارات خطوط الأنابيب بطول 120 كم وتحديد حقول الآبار." },
@@ -71,7 +71,7 @@ const content = {
     experience: {
       title: "Professional Career",
       company: "AAW Consulting Engineers",
-      position: "Senior Surveyor (1997 – 2023)",
+      position: "Senior Surveyor (2004 – 2023)",
       projects: [
         { title: "Uptown Cairo (Emaar) - Egypt", desc: "Established major control points & detailed topographic mapping." },
         { title: "Oman Water Scheme - Oman", desc: "Lead pipeline survey (120 km) and strategic well field mapping." },
