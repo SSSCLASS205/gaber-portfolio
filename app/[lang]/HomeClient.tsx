@@ -16,7 +16,7 @@ export default function HomeClient({ lang }: { lang: string }) {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": isArabic ? "جابر سعيد" : "Gaber Said",
-            "jobTitle": isArabic ? "خبير مساحة هندسية" : "Senior Land Surveyor",
+            "jobTitle": isArabic ? "اخصائي مساحه وخرائط" : "Senior Land Surveyor",
             "url": "https://gaber-civil.vercel.app/", // استبدله برابط موقعك الحقيقي لاحقاً
             "image": "https://gaber-civil.vercel.app/image.jpeg",
             "address": {
