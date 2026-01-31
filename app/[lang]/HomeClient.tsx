@@ -67,7 +67,7 @@ export default function HomeClient({ lang }: { lang: string }) {
           {/* STATS BAR */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
             <div className="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
-              <div className="text-4xl font-black text-blue-600 dark:text-blue-400 mb-2">20+</div>
+              <div className="text-4xl font-black text-blue-600 dark:text-blue-400 mb-2">10+</div>
               <div className="text-gray-600 dark:text-gray-300 font-semibold">{t.stats.years}</div>
             </div>
             <div className="bg-white dark:bg-slate-800 rounded-2xl shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
