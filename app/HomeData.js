@@ -2,7 +2,7 @@ const content = {
   ar: {
     name: "جابر سعيد",
     title: "اخصائي مساحه وخرائط",
-    description: "أكثر من عقدين من التميز في قلب المشاريع الإنشائية الكبرى. بخبرة تمتد لأكثر من 20 عاماً في (السعودية، سلطنة عمان، اليمن، ومصر)، كرسنا مهاراتنا لتقديم أدق الحلول المساحية لخدمة الجهات الحكومية وكبرى الشركات العالمية مثل AAW للاستشارات الهندسية، لضمان نجاح أضخم المشاريع بأعلى معايير الجودة.",
+    description: "تميز راسخ في تنفيذ الحلول المساحية للمشاريع الإنشائية الكبرى داخل السعودية، سلطنة عمان، اليمن، ومصر. خبرة عملية مع جهات حكومية وشركات استشارية عالمية مثل AAW، لضمان نجاح المشاريع وفق أعلى معايير الدقة والجودة.",
     stats: {
       years: "سنوات خبرة",
       projects: "مشاريع دولية",
@@ -47,7 +47,7 @@ const content = {
   en: {
     name: "Gaber Said",
     title: "Senior Surveying Expert",
-    description: "With over 20 years of field excellence across major engineering landscapes in KSA, Oman, Yemen, and Egypt. We provide high-precision surveying services tailored for government entities and industry giants like AAW Consulting Engineers, utilizing cutting-edge technology to form the foundation of successful global projects.",
+    description: "Proven expertise in delivering surveying solutions for major construction projects across Saudi Arabia, Oman, Yemen, and Egypt. Hands-on experience working with government entities and global engineering consultancies such as AAW, ensuring project success through the highest standards of accuracy and quality.",
     stats: {
       years: "Years of Excellence",
       projects: "Regional Projects",
