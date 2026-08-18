@@ -28,8 +28,8 @@ export default function ContactClient({ lang }: { lang: string }) {
       ),
       title: t.whatsappTitle,
       subtitle: t.whatsappSubtitle,
-      contact: "+966 57 501 4929",
-      link: "https://wa.me/966575014929",
+      contact: "+966 53 485 6694",
+      link: "https://wa.me/966534856694",
       color: "from-green-500 to-green-600"
     }
   ];
