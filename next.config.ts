@@ -1,9 +1,9 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  trailingSlash: true, 
-  images: {
-    unoptimized: true, // S3 لا  معالجة الصور تلقائياً
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  trailingSlash: true,
+  async redirects() {
+    return [{ source: "/", destination: "/ar/", permanent: true }];
   },
 };
-
 export default nextConfig;
